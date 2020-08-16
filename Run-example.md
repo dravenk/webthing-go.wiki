@@ -5,7 +5,11 @@
  
  go run examples/single-thing/single-thing.go
  ```
- 
+You can also run a sample with [docker](https://hub.docker.com/r/dravenk/webthing):
+```
+docker run -ti --name single-thing -p 8888:8888 -d dravenk/webthing
+```
+
  All [Web Thing REST API](https://iot.mozilla.org/wot/#web-thing-rest-api) are currently supported.
  The currently built Server supports lookup using Thing's title or index in Things.
  
