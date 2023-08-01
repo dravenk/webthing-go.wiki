@@ -14,14 +14,14 @@ docker run -ti --name single-thing -p 8888:8888 -d dravenk/webthing
  The currently built Server supports lookup using Thing's title or index in Things.
  
 ```
- # The default address is http://localhost:8888/things
- curl -X GET http://localhost:8888/things
+# The default address is http://localhost:8888/things
+curl -X GET http://localhost:8888/things
  
- # Example: Get a description of a Thing
- # use the Thing index.
- curl -X GET http://localhost:8888
- # Or use the Thing title.
- curl -X GET http://localhost:8888/Lamp
+# Example: Get a description of a Thing
+# use the Thing index.
+curl -X GET http://localhost:8888
+# Or use the Thing title.
+curl -X GET http://localhost:8888/Lamp
 ```
 
 #### Example: Properties
